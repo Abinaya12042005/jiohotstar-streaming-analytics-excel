@@ -4,7 +4,7 @@ One Excel workbook that contains the full project: raw data, cleaned data, a 46-
 
 > **Disclaimer:** Independent portfolio project, not affiliated with JioHotstar. All data is simulated and plan prices are assumed.
 
-![Dashboard](dashboard_screenshot.png)
+![Dashboard](dashboarddashboard_screenshot.png)
 
 ## Download and open
 1. Open [`JioHotstar_Streaming_Analytics_Dashboard.xlsx`](JioHotstar_Streaming_Analytics_Dashboard.xlsx) in this repo and click **Download raw file** (about 51 MB, GitHub cannot preview it)
