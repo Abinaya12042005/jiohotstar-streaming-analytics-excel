@@ -5,12 +5,10 @@ One Excel workbook that contains the full project: raw data, cleaned data, a 46-
 > **Disclaimer:** Independent portfolio project, not affiliated with JioHotstar. All data is simulated and plan prices are assumed.
 
 ![Dashboard](dashboarddashboard_screenshot.png)
-
 ## Download and open
-1. Open [`JioHotstar_Streaming_Analytics_Dashboard.xlsx`](JioHotstar_Streaming_Analytics_Dashboard.xlsx) in this repo and click **Download raw file** (about 51 MB, GitHub cannot preview it)
+1. Go to the [Releases page](https://github.com/Abinaya12042005/jiohotstar-streaming-analytics-excel/releases/latest) and download `JioHotstar_Streaming_Analytics_Dashboard.xlsx` (about 51 MB)
 2. Open it in **Excel desktop** (Microsoft 365 or Excel 2013+) and click **Enable Editing**
 3. Go to the **DASHBOARD** sheet and click the slicers (plan, gender, age group, category). All KPIs and charts update together
-
 ## What is inside the workbook
 
 | Sheet | Contents |
